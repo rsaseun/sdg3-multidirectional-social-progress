@@ -1,14 +1,27 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "sdg3-multidirectional-social-progress: code and data for 'Social progress in many directions: multidimensional deprivation, divergent pathways and policy entry points for the health Sustainable Development Goal in Sub-Saharan Africa'"
-version: 1.0.0
-date-released: 2026-11-15
+version: 2.0.0
+date-released: 2026-12-30
 license: MIT
 repository-code: "https://github.com/<your-username>/sdg3-multidirectional-social-progress"
 authors:
   - family-names: "Raji"
     given-names: "Saheed A."
     orcid: "https://orcid.org/0000-0002-5890-5414"
+    affiliation: "Fire/EMS Department, Prince George's County, Largo, Maryland, United States"
+  - family-names: "Oladimeji"
+    given-names: "Abolade"
+    orcid: "https://orcid.org/0000-0003-2028-2191"
+    affiliation: "Department of Geography and Sociology, Samford University, Birmingham, Alabama, United States"
+  - family-names: "Demehin"
+    given-names: "Michael"
+    orcid: "https://orcid.org/0000-0002-2713-9219"
+    affiliation: "Department of Health and Social Science, London School of Science and Technology, Aston Campus, Birmingham, United Kingdom"
+  - family-names: "Wunude"
+    given-names: "Emmanuel"
+    orcid: "https://orcid.org/0000-0002-2246-0414"
+    affiliation: "Department of Geography, University of Lagos, Lagos, Nigeria"
 keywords:
   - Sustainable Development Goal 3
   - social determinants of health
@@ -22,6 +35,12 @@ preferred-citation:
   authors:
     - family-names: "Raji"
       given-names: "Saheed A."
+    - family-names: "Oladimeji"
+      given-names: "Abolade"
+    - family-names: "Demehin"
+      given-names: "Michael"
+    - family-names: "Wunude"
+      given-names: "Emmanuel"
   journal: "SN Social Sciences"
   status: submitted
   year: 2026

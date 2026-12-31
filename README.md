@@ -77,7 +77,7 @@ python scripts/make_all.py --use-cache
 
 | Paper | Script | Function | Output | Content |
 |---|---|---|---|---|
-| Fig. 1 | `scripts/figures/fig_01_framework.py` | `sdg3_social_directions.figures.figure_1_framework` | `outputs/figures/Fig1.png/.tif` | Conceptual framework: four directions of social progress |
+| Fig. 1 | `scripts/figures/fig_01_framework.py` | `sdg3_social_directions.figures.figure_1_framework` | `outputs/figures/Fig1.png/.tif` | Conceptual framework: six social dimensions, four analysis steps (dimensions, direction, distribution, policy) and ten SDG 3 targets |
 | Fig. 2 | `scripts/figures/fig_02_deprivation_profiles.py` | `sdg3_social_directions.figures.figure_2_deprivation_profiles` | `outputs/figures/Fig2.png/.tif` | Country deprivation profiles (Alkire–Foster matrix and scores) |
 | Fig. 3 | `scripts/figures/fig_03_geography_compounding.py` | `sdg3_social_directions.figures.figure_3_geography_compounding` | `outputs/figures/Fig3.png/.tif` | Map of deprivation, domain contributions, co-deprivation lift |
 | Fig. 4 | `scripts/figures/fig_04_direction_matrix.py` | `sdg3_social_directions.figures.figure_4_direction_matrix` | `outputs/figures/Fig4.png/.tif` | Directional association matrix (convergent / divergent) |
@@ -121,6 +121,20 @@ python scripts/make_all.py --use-cache
 See `data/README.md` and `data/codebook.csv`. All values are public estimates from United Nations custodian agencies,
 the World Bank and other international sources; please cite the original producers when reusing them. Map boundaries are
 derived from Natural Earth (public domain).
+
+## Authors
+
+Saheed A. Raji (Fire/EMS Department, Prince George's County, Largo, Maryland, United States; corresponding author),
+Abolade Oladimeji (Department of Geography and Sociology, Samford University, Birmingham, Alabama, United States),
+Michael Demehin (Department of Health and Social Science, London School of Science and Technology, Aston Campus,
+Birmingham, United Kingdom) and Emmanuel Wunude (Department of Geography, University of Lagos, Lagos, Nigeria).
+
+## Version history
+
+- **2.0.0 (30 December 2026).** Fig. 1 redrawn without research-question labels: the four boxes are now titled
+  Dimensions, Direction, Distribution and Policy. Author list extended to four authors (`CITATION.cff`, `LICENSE`,
+  README). Analysis, data, numbers, other figures and tables are unchanged.
+- **1.0.0 (15 November 2026).** First release with the submitted manuscript.
 
 ## Citation
 

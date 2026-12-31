@@ -68,10 +68,10 @@ def figure_1_framework(R, path):
         ax.add_patch(Rectangle((0.5, y), 17, 6, fc=DIM_COL[D], ec="0.25", lw=0.5, hatch=DIM_HATCH[D], alpha=0.35))
         ax.text(9, y + 3, D.replace(" and ", "\nand "), ha="center", va="center", fontsize=6, linespacing=1.1,
                 bbox=dict(fc="white", ec="none", alpha=0.75, pad=0.6))
-    box(21.5, 37, 20, 16, "RQ1  Dimensions", "Alkire–Foster counting\nof social deprivations:\nhow they combine\nand compound", "#F2F2F2")
-    box(46, 37, 21, 16, "RQ2  Direction", "convergent (+) and\ndivergent (−) links with\nten SDG 3 targets,\nnet of national income", "#F2F2F2")
-    box(46, 15.5, 21, 16, "RQ3  Distribution", "quantile regression:\nis social deprivation more\nconsequential for laggards\nthan for leaders?", "#F2F2F2")
-    box(21.5, 0, 45.5, 10.5, "RQ4  Policy", "gap-weighted multi-target leverage → country entry points;\nSDG 1.2-style halving of deprivation → attainment gains by 2030",
+    box(21.5, 37, 20, 16, "Dimensions", "Alkire–Foster counting\nof social deprivations:\nhow they combine\nand compound", "#F2F2F2")
+    box(46, 37, 21, 16, "Direction", "convergent (+) and\ndivergent (−) links with\nten SDG 3 targets,\nnet of national income", "#F2F2F2")
+    box(46, 15.5, 21, 16, "Distribution", "quantile regression:\nweight of social deprivation\nfor laggards compared\nwith leaders", "#F2F2F2")
+    box(21.5, 0, 45.5, 10.5, "Policy", "gap-weighted multi-target leverage → country entry points;\nSDG 1.2-style halving of deprivation → attainment gains by 2030",
         "#E8F1F8")
     ax.text(86, 56, "SDG 3 targets", ha="center", fontsize=7, fontweight="bold")
     for i, t in enumerate(TGT_ORDER):

@@ -1,4 +1,4 @@
-"""Fig. 1: Conceptual framework: four directions of social progress.
+"""Fig. 1: Conceptual framework: social dimensions, four analysis steps and the SDG 3 targets.
 
 Regenerates outputs/figures/Fig1.png and .tif (600 dpi, RGB) from the cached results.
 """
